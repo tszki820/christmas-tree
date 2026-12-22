@@ -19,7 +19,7 @@ import { GestureRecognizer, FilesetResolver, DrawingUtils } from "@mediapipe/tas
 // --- 动态生成照片列表 (1.jpg 到 60.jpg) ---
 const TOTAL_NUMBERED_PHOTOS = 60;
 const bodyPhotoPaths = [
-  ...Array.from({ length: TOTAL_NUMBERED_PHOTOS }, (_, i) => `myphoto/${i + 1}.jpg`)
+  ...Array.from({ length: 30 }, (_, i) => `${import.meta.env.BASE_URL}myphoto/${i + 1}.jpg`)
 ];
 
 // --- 视觉配置 ---
