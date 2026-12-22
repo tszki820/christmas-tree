@@ -17,10 +17,11 @@ import * as random from 'maath/random';
 import { GestureRecognizer, FilesetResolver, DrawingUtils } from "@mediapipe/tasks-vision";
 
 // --- 动态生成照片列表 (1.jpg 到 60.jpg) ---
-const TOTAL_NUMBERED_PHOTOS = 60;
-const bodyPhotoPaths = [
-  ...Array.from({ length: 30 }, (_, i) => `${import.meta.env.BASE_URL}myphoto/${i + 1}.jpg`)
-];
+const TOTAL_NUMBERED_PHOTOS = 30;
+const bodyPhotoPaths = Array.from(
+  { length: TOTAL_NUMBERED_PHOTOS },
+  (_, i) => `${import.meta.env.BASE_URL}myphoto/${i + 1}.jpg`
+);
 
 // --- 视觉配置 ---
 const CONFIG = {
